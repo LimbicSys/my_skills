@@ -1,0 +1,4 @@
+interface:
+  display_name: "Rust Typed Architecture"
+  short_description: "Strong typed Rust design with isolated effects"
+  default_prompt: "Use $rust-typed-architecture to design this Rust code with strong domain types, a pure core, and explicit side-effect boundaries."
